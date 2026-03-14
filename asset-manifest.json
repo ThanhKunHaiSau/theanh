@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/theanh/static/css/main.f855e6bc.css",
+    "main.js": "/theanh/static/js/main.d09afbd8.js",
+    "static/js/453.80163c6e.chunk.js": "/theanh/static/js/453.80163c6e.chunk.js",
+    "static/media/logo.svg": "/theanh/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/theanh/index.html",
+    "main.f855e6bc.css.map": "/theanh/static/css/main.f855e6bc.css.map",
+    "main.d09afbd8.js.map": "/theanh/static/js/main.d09afbd8.js.map",
+    "453.80163c6e.chunk.js.map": "/theanh/static/js/453.80163c6e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.d09afbd8.js"
+  ]
+}
